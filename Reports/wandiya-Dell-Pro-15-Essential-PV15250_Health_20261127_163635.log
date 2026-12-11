@@ -1,0 +1,42 @@
+UBUNTU SERVER HEALTH REPORT - wandiya-Dell-Pro-15-Essential-PV15250
+Report Time: Fri 27 Nov 2026 04:36:35 PM GMT
+==========================================
+
+[1/4] Disk Capacity
+Filesystem      Size  Used Avail Use% Mounted on
+efivarfs        438K  327K  107K  76% /sys/firmware/efi/efivars
+/dev/nvme0n1p3  456G   26G  408G   6% /
+/dev/nvme0n1p1  1.1G   56M  1.1G   6% /boot/efi
+
+[2/4] Memory and Swap
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       4.2Gi       520Mi       915Mi       2.7Gi       2.1Gi
+Swap:          2.0Gi       1.7Gi       299Mi
+
+[3/4] Critical Service Status
+NetworkManager       active
+systemd-resolved     active
+apache2              active
+mariadb              active
+
+[4/4] Recent System Errors
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: index 6 is out of range for type 'SUPGIPCPU [1]'
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: UBSAN: array-index-out-of-bounds in /var/lib/dkms/virtualbox/6.1.50/build/vboxdrv/SUPDrvGip.c:4261:52
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: index 2 is out of range for type 'SUPGIPCPU [1]'
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: UBSAN: array-index-out-of-bounds in /var/lib/dkms/virtualbox/6.1.50/build/vboxdrv/SUPDrvGip.c:3984:53
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: index 2 is out of range for type 'SUPGIPCPU [1]'
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: UBSAN: array-index-out-of-bounds in /var/lib/dkms/virtualbox/6.1.50/build/vboxdrv/common/log/logrel.c:99:43
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: index 307 is out of range for type 'uint32_t [1]'
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: UBSAN: array-index-out-of-bounds in /var/lib/dkms/virtualbox/6.1.50/build/vboxdrv/common/log/log.c:2949:31
+Nov 27 08:06:52 wandiya-Dell-Pro-15-Essential-PV15250 kernel: index 307 is out of range for type 'uint32_t [1]'
+Nov 27 08:09:47 wandiya-Dell-Pro-15-Essential-PV15250 systemd[1808]: Failed to start Application launched by gnome-session-binary.
+Nov 27 08:09:47 wandiya-Dell-Pro-15-Essential-PV15250 systemd[1808]: Failed to start Application launched by gnome-session-binary.
+Nov 27 08:09:47 wandiya-Dell-Pro-15-Essential-PV15250 systemd[1808]: Failed to start Application launched by gnome-session-binary.
+Nov 27 08:09:49 wandiya-Dell-Pro-15-Essential-PV15250 systemd[1808]: Failed to start Application launched by gnome-session-binary.
+Nov 27 08:09:50 wandiya-Dell-Pro-15-Essential-PV15250 gdm-launch-environment][1164]: GLib-GObject: g_object_unref: assertion 'G_IS_OBJECT (object)' failed
+Nov 27 12:35:12 wandiya-Dell-Pro-15-Essential-PV15250 kernel: i915 0000:00:02.0: [drm] *ERROR* Unclaimed access detected prior to suspending
+Nov 27 12:41:14 wandiya-Dell-Pro-15-Essential-PV15250 kernel: DMAR: DRHD: handling fault status reg 2
+Nov 27 12:41:14 wandiya-Dell-Pro-15-Essential-PV15250 kernel: DMAR: [DMA Read NO_PASID] Request device [02:00.0] fault addr 0x0 [fault reason 0x06] PTE Read access is not set
+Nov 27 15:30:13 wandiya-Dell-Pro-15-Essential-PV15250 kernel: Bluetooth: hci0: Failed to read codec capabilities (-22)
+Nov 27 16:27:25 wandiya-Dell-Pro-15-Essential-PV15250 kernel: Out of memory: Killed process 3345 (whatsdev) total-vm:1208025480kB, anon-rss:464384kB, file-rss:640kB, shmem-rss:604kB, UID:1001 pgtables:3388kB oom_score_adj:300
+Nov 27 16:27:27 wandiya-Dell-Pro-15-Essential-PV15250 kernel: Out of memory: Killed process 19861 (code) total-vm:1520681728kB, anon-rss:425832kB, file-rss:496kB, shmem-rss:23108kB, UID:1001 pgtables:3948kB oom_score_adj:300

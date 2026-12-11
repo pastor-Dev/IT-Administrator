@@ -1,0 +1,75 @@
+==================================================
+LINUX SYSTEM PERFORMANCE AUDIT
+Hostname: wandiya-Dell-Pro-15-Essential-PV15250
+Audit time: Fri 27 Nov 2026 03:51:56 PM GMT
+==================================================
+[1] SYSTEM INFORMATION
+ Static hostname: wandiya-Dell-Pro-15-Essential-PV15250
+       Icon name: computer-laptop
+         Chassis: laptop
+      Machine ID: a4af55db477308f4febb710b6902b2c7
+         Boot ID: 321be446a33c41369fa51f889c682079
+Operating System: Ubuntu 22.04.5 LTS
+          Kernel: Linux 6.8.0-138-generic
+    Architecture: x86-64
+ Hardware Vendor: Dell Inc.
+  Hardware Model: Dell Pro 15 Essential PV15250
+
+[2] RUNNING PROCESSES (top 30 by memory)
+    PID USER     %CPU %MEM COMMAND
+   3345 wandiya   3.3  7.0 whatsdev
+  24590 wandiya  30.3  6.3 chrome
+   5693 wandiya   2.9  6.2 chrome
+  19861 wandiya   2.8  6.1 code
+  25080 wandiya   4.9  5.2 chrome
+   4342 wandiya   3.8  4.5 chrome
+  11884 wandiya   0.3  4.3 chrome
+   6697 wandiya  40.7  4.0 chrome
+  10914 wandiya   0.4  3.7 firefox
+  23120 wandiya   0.2  3.2 code
+   1987 wandiya  13.4  2.8 gnome-shell
+  22318 wandiya   0.0  2.5 chrome
+  21962 wandiya   0.1  2.5 code
+   7763 wandiya   0.1  2.4 chrome
+   7991 wandiya   0.2  2.3 chrome
+   4392 wandiya  21.0  1.9 chrome
+   7626 wandiya   0.0  1.9 chrome
+  19759 wandiya   0.4  1.9 code
+  11681 wandiya   0.0  1.8 chrome
+  20100 wandiya   0.0  1.8 copilot-runtime
+  19933 wandiya   0.1  1.8 code
+  11727 wandiya   0.0  1.7 chrome
+   6680 wandiya   0.0  1.6 chrome
+  23171 wandiya   0.0  1.6 code
+   6679 wandiya   0.0  1.5 chrome
+  19897 wandiya   2.7  1.5 code
+  25089 wandiya   0.0  1.4 chrome
+  11423 wandiya   0.0  1.4 Privileged Cont
+   5702 wandiya   0.0  1.3 chrome
+  22283 wandiya   0.0  1.2 chrome
+
+[3] DISK CAPACITY
+Device                 MountedOn              SizeGB     FreeGB  FreePercent
+/dev/nvme0n1p3         /                      455.51     407.23        89.40
+/dev/nvme0n1p1         /boot/efi                1.07       1.02        94.92
+
+[4] MEMORY SUMMARY
+Total RAM GB: 7.45
+Available RAM GB: 1.48
+Used RAM GB: 5.97
+Memory used percent: 80.15
+
+[5] CPU SAMPLE
+Name: 13th Gen Intel(R) Core(TM) i5-1334U
+Logical processors: 12
+Load average (1, 5, 15 min): 1.82 1.45 1.01
+Approx CPU load percent (1-min load / cores): 15.17
+
+[6] UPTIME
+Last boot: 2026-11-27 08:06:43
+Uptime: up 7 hours, 45 minutes
+
+[7] THRESHOLD CHECKS
+Memory free percentage OK
+/ disk free percentage OK
+/boot/efi disk free percentage OK

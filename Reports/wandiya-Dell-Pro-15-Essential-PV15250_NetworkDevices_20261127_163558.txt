@@ -1,0 +1,69 @@
+UBUNTU NETWORK REPORT - wandiya-Dell-Pro-15-Essential-PV15250
+Report Time: Fri 27 Nov 2026 04:35:58 PM GMT
+==========================================
+
+[1/4] IP Addresses
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+wlp2s0           UP             192.168.0.163/24 fe80::5fc6:2f39:d894:c792/64 
+
+[2/4] Routing Table
+default via 192.168.0.1 dev wlp2s0 proto dhcp metric 600 
+169.254.0.0/16 dev wlp2s0 scope link metric 1000 
+192.168.0.0/24 dev wlp2s0 proto kernel scope link src 192.168.0.163 metric 600 
+
+[3/4] Listening and Established Connections
+Netid State     Recv-Q Send-Q        Local Address:Port     Peer Address:PortProcess                                     
+udp   ESTAB     0      0             192.168.0.163:55160  142.251.102.94:443  users:(("chrome",pid=4394,fd=25))          
+udp   ESTAB     0      0                 127.0.0.1:51291      127.0.0.53:53   users:(("code",pid=27393,fd=51))           
+udp   ESTAB     0      0             192.168.0.163:47861   142.251.150.4:443  users:(("chrome",pid=4394,fd=18))          
+udp   ESTAB     0      0             192.168.0.163:52088     192.168.0.1:53                                              
+udp   ESTAB     0      0             192.168.0.163:40137  142.251.47.106:443  users:(("chrome",pid=4394,fd=94))          
+udp   ESTAB     0      0             192.168.0.163:48449     192.168.0.1:53                                              
+udp   ESTAB     0      0             192.168.0.163:48634   142.251.30.95:443  users:(("chrome",pid=4394,fd=72))          
+udp   UNCONN    0      0             127.0.0.53%lo:53            0.0.0.0:*                                               
+udp   ESTAB     0      0      192.168.0.163%wlp2s0:68        192.168.0.1:67                                              
+udp   ESTAB     0      0             192.168.0.163:33249 142.250.140.100:443  users:(("chrome",pid=4394,fd=32))          
+udp   UNCONN    0      0                   0.0.0.0:58517         0.0.0.0:*                                               
+udp   UNCONN    0      0               224.0.0.251:5353          0.0.0.0:*    users:(("chrome",pid=4394,fd=165))         
+udp   UNCONN    0      0               224.0.0.251:5353          0.0.0.0:*    users:(("chrome",pid=4342,fd=157))         
+udp   UNCONN    0      0               224.0.0.251:5353          0.0.0.0:*    users:(("whatsdev",pid=3273,fd=29))        
+udp   UNCONN    0      0               224.0.0.251:5353          0.0.0.0:*    users:(("chrome",pid=4394,fd=88))          
+udp   UNCONN    0      0                   0.0.0.0:5353          0.0.0.0:*                                               
+udp   ESTAB     0      0             192.168.0.163:54686     192.168.0.1:53                                              
+udp   ESTAB     0      0             192.168.0.163:42431  173.194.153.67:443  users:(("chrome",pid=4394,fd=45))          
+udp   UNCONN    0      0                      [::]:39054            [::]:*                                               
+udp   UNCONN    0      0                      [::]:5353             [::]:*                                               
+tcp   LISTEN    0      80                127.0.0.1:3306          0.0.0.0:*                                               
+tcp   LISTEN    0      4096          127.0.0.53%lo:53            0.0.0.0:*                                               
+tcp   LISTEN    0      128               127.0.0.1:631           0.0.0.0:*                                               
+tcp   LISTEN    0      511               127.0.0.1:37875         0.0.0.0:*    users:(("code",pid=27393,fd=45))           
+tcp   TIME-WAIT 0      0             192.168.0.163:55360  74.151.238.137:443                                             
+tcp   ESTAB     0      121442        192.168.0.163:41680   140.82.114.21:443  users:(("code",pid=27393,fd=47))           
+tcp   ESTAB     0      0             192.168.0.163:44824   140.82.112.22:443  users:(("copilot-runtime",pid=27489,fd=44))
+tcp   ESTAB     0      0             192.168.0.163:60290 192.178.223.188:5228 users:(("chrome",pid=4394,fd=35))          
+tcp   ESTAB     0      0             192.168.0.163:49250  172.64.155.209:443  users:(("chrome",pid=4394,fd=23))          
+tcp   ESTAB     0      0             192.168.0.163:33830   34.107.243.93:443  users:(("firefox",pid=10914,fd=90))        
+tcp   ESTAB     0      0             192.168.0.163:58572   20.195.74.197:443  users:(("code",pid=27265,fd=46))           
+tcp   ESTAB     0      0             192.168.0.163:40686   140.82.113.26:443  users:(("chrome",pid=4394,fd=21))          
+tcp   ESTAB     0      0             192.168.0.163:44828   140.82.112.22:443  users:(("copilot-runtime",pid=27489,fd=45))
+tcp   ESTAB     0      0             192.168.0.163:37138    104.18.39.21:443  users:(("chrome",pid=4394,fd=66))          
+tcp   ESTAB     0      0             192.168.0.163:40698   140.82.113.26:443  users:(("chrome",pid=4394,fd=22))          
+tcp   ESTAB     0      0             192.168.0.163:60288 192.178.223.188:5228 users:(("chrome",pid=4394,fd=46))          
+tcp   ESTAB     0      0             192.168.0.163:56394  172.64.155.209:443  users:(("chrome",pid=4394,fd=17))          
+tcp   ESTAB     0      0             192.168.0.163:41670   140.82.114.21:443  users:(("code",pid=27393,fd=53))           
+tcp   ESTAB     0      0             192.168.0.163:59892    104.18.39.21:443  users:(("chrome",pid=4394,fd=30))          
+tcp   ESTAB     0      0             192.168.0.163:41686   140.82.114.21:443  users:(("code",pid=27393,fd=60))           
+tcp   ESTAB     0      0             192.168.0.163:50918    104.18.39.21:443  users:(("chrome",pid=4394,fd=24))          
+tcp   ESTAB     0      0             192.168.0.163:38432   140.82.113.26:443  users:(("chrome",pid=4394,fd=41))          
+tcp   ESTAB     0      4708          192.168.0.163:46432   20.184.175.12:443  users:(("code",pid=27265,fd=33))           
+tcp   TIME-WAIT 0      0             192.168.0.163:45944  74.151.238.137:443                                             
+tcp   ESTAB     0      0             192.168.0.163:41664   140.82.114.21:443  users:(("code",pid=27393,fd=52))           
+tcp   ESTAB     0      0             192.168.0.163:41700   140.82.114.21:443  users:(("code",pid=27393,fd=54))           
+tcp   TIME-WAIT 0      0             192.168.0.163:34268  74.151.238.137:443                                             
+tcp   ESTAB     0      0             192.168.0.163:58902 185.199.110.133:443  users:(("code",pid=27265,fd=30))           
+tcp   TIME-WAIT 0      0             192.168.0.163:34362  34.149.226.178:443                                             
+tcp   LISTEN    0      511                       *:80                  *:*                                               
+tcp   LISTEN    0      128                   [::1]:631              [::]:*                                               
+
+[4/4] ARP / Neighbor Table
+192.168.0.1 dev wlp2s0 lladdr 0c:61:f9:86:d8:d7 REACHABLE

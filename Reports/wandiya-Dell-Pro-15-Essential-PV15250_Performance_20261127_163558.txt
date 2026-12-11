@@ -1,0 +1,45 @@
+==================================================
+UBUNTU SYSTEM PERFORMANCE AUDIT - wandiya-Dell-Pro-15-Essential-PV15250
+Audit Time: Fri 27 Nov 2026 04:35:58 PM GMT
+==================================================
+
+[1/4] Operating System & Uptime
+OS: Ubuntu 22.04.5 LTS
+Kernel: Linux 6.8.0-138-generic
+Last boot / uptime:
+2026-11-27 08:06:43
+ 16:35:58 up  8:29,  1 user,  load average: 2.56, 1.75, 1.51
+
+[2/4] Disk Capacity
+Filesystem     Type      Size  Used Avail Use% Mounted on
+tmpfs          tmpfs     763M  3.2M  760M   1% /run
+efivarfs       efivarfs  438K  327K  107K  76% /sys/firmware/efi/efivars
+/dev/nvme0n1p3 ext4      456G   26G  408G   6% /
+tmpfs          tmpfs     3.8G  175M  3.6G   5% /dev/shm
+tmpfs          tmpfs     5.0M  4.0K  5.0M   1% /run/lock
+/dev/nvme0n1p1 vfat      1.1G   56M  1.1G   6% /boot/efi
+tmpfs          tmpfs     763M  136K  763M   1% /run/user/1001
+
+[3/4] Memory & CPU
+CPU:
+Architecture:                            x86_64
+CPU(s):                                  12
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+NUMA node0 CPU(s):                       0-11
+
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       4.3Gi       438Mi       934Mi       2.7Gi       2.0Gi
+Swap:          2.0Gi       1.7Gi       299Mi
+
+[4/4] Top 10 Memory-Consuming Processes
+    PID COMMAND         %MEM %CPU   RSS
+  27342 code             6.6 24.8 518668
+  24590 chrome           6.1 24.8 483140
+  25080 chrome           5.9  9.2 467496
+  25469 chrome           4.8  2.3 379076
+   5693 chrome           4.7  2.7 367036
+  27583 code             4.0  1.5 315220
+  10914 firefox          3.6  0.4 288788
+   4342 chrome           3.5  3.7 273588
+   6697 chrome           2.9 36.1 229948
+  27393 code             2.9  1.6 228124

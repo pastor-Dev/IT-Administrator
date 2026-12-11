@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-AIP | Intelligence Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>IT-AIP<span>.</span></h2>
+    <p class="subtitle">INTELLIGENCE PLATFORM</p>
+
+    <nav>
+        <a class="active" href="#">Overview</a>
+        <a href="#registered-devices">Devices</a>
+        <a href="#">Performance</a>
+        <a href="#">Network</a>
+        <a href="#">Security</a>
+        <a href="#">Reports</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <p>Administrator</p>
+        <small>System Controller</small>
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>Dashboard Overview</h1>
+            <p>Monitor and manage your IT infrastructure.</p>
+        </div>
+        <div class="status">● System Online</div>
+    </header>
+
+    <section class="welcome">
+        <div>
+            <h2>Welcome to IT-AIP</h2>
+            <p>Centralized IT Administration & Intelligence Monitoring</p>
+        </div>
+        <div class="version">VERSION 0.1.0</div>
+    </section>
+
+    <section class="metrics">
+        <div class="card">
+            <p>CPU USAGE</p>
+            <h2 id="cpu">--%</h2>
+            <small>Processor utilization</small>
+        </div>
+
+        <div class="card">
+            <p>MEMORY USAGE</p>
+            <h2 id="ram">--%</h2>
+            <small>RAM utilization</small>
+        </div>
+
+        <div class="card">
+            <p>DISK USAGE</p>
+            <h2 id="disk">--%</h2>
+            <small>Storage utilization</small>
+        </div>
+
+        <div class="card">
+            <p>DEVICE STATUS</p>
+            <h2 id="device">--</h2>
+            <small>Local administrator device</small>
+        </div>
+    </section>
+
+    <section class="system-panel">
+        <h2>System Information</h2>
+        <div class="system-details">
+            <p>Hostname: <strong id="hostname">Loading...</strong></p>
+            <p>Operating System: <strong id="os">Loading...</strong></p>
+            <p>Processor: <strong id="processor">Loading...</strong></p>
+            <p>Uptime: <strong id="uptime">Loading...</strong></p>
+        </div>
+    </section>
+
+<section class="system-panel" id="registered-devices">
+    <div class="section-header">
+        <div>
+            <h2>Registered Devices</h2>
+            <p>Devices connected to the IT-AIP platform.</p>
+        </div>
+
+        <button onclick="loadRegisteredDevices()">
+            Refresh Devices
+        </button>
+    </div>
+       
+
+    <div class="device-statistics">
+
+    <div class="device-stat-card">
+        <div class="stat-icon">▣</div>
+        <div>
+            <p>TOTAL DEVICES</p>
+            <h3 id="total-devices">0</h3>
+        </div>
+    </div>
+
+    <div class="device-stat-card">
+        <div class="stat-icon online-icon">●</div>
+        <div>
+            <p>ONLINE DEVICES</p>
+            <h3 id="online-devices">0</h3>
+        </div>
+    </div>
+
+    <div class="device-stat-card">
+        <div class="stat-icon offline-icon">●</div>
+        <div>
+            <p>OFFLINE DEVICES</p>
+            <h3 id="offline-devices">0</h3>
+        </div>
+    </div>
+
+</div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Device Name</th>
+                    <th>Hostname</th>
+                    <th>IP Address</th>
+                    <th>Operating System</th>
+                    <th>Status</th>
+                    <th>Date Registered</th>
+                </tr>
+            </thead>
+
+            <tbody id="devices-table-body">
+                <tr>
+                    <td colspan="6">Loading registered devices...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+    <footer>IT-AIP © 2026 | Intelligent Infrastructure Monitoring</footer>
+</main>
+
+
+
+<!-- DEVICE DETAILS MODAL -->
+<div id="device-modal" class="device-modal">
+
+    <div class="device-modal-content">
+
+        <div class="modal-header">
+            <div>
+                <h2>Device Information</h2>
+                <p>Detailed endpoint information</p>
+            </div>
+
+            <button class="modal-close"
+                onclick="closeDeviceModal()">
+                &times;
+            </button>
+        </div>
+
+        <div id="device-details-content">
+            Loading device information...
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/js/dashboard.js"></script>
+</body>
+</html>
